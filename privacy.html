@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>隐私政策 · Vault Sync</title>
+  <meta name="description" content="了解 Vault Sync 如何访问、使用、保存和删除 Google Drive 数据。">
+  <link rel="stylesheet" href="site.css">
+  <link rel="icon" href="mark.svg">
+</head>
+<body>
+<header>
+  <a class="brand" href="./"><img src="mark.svg" alt="" width="34" height="34">Vault Sync</a>
+  <nav aria-label="主要导航"><a href="privacy.html" aria-current="page">隐私政策</a><a href="terms.html">使用条款</a></nav>
+</header>
+<main class="doc">
+  <h1>隐私政策</h1>
+  <p class="date">Vault Sync · 2026 年 12 月 14 日</p>
+  <p>Vault Sync 在你的设备上运行。你可以只同步两个本地文件夹，也可以主动连接 Google Drive。使用本地配对无需登录 Google。</p>
+  <h2>访问哪些 Google 数据</h2>
+  <p>连接 Drive 时，应用读取账号标识、邮箱或显示名称，用来显示并核对当前账号。它会列出文件夹，读取文件和目录的名称、标识、版本、修改时间、校验值、访问能力及变更记录，以查找目标和判断哪些内容需要同步。</p>
+  <p>应用请求完整的 Google Drive 访问权限（<code>https://www.googleapis.com/auth/drive</code>）。这项权限允许查看和管理整个云端硬盘。只授权本应用创建的文件，无法可靠识别你从其他设备或应用放入资料库的文件。</p>
+  <h2>怎样使用这些数据</h2>
+  <p>同步范围由你选择的文件夹决定。同步会读取和传输文件内容与相关元数据，按两端的变化创建、更新、移动文件或将文件移入回收站。应用也会保存同步标记和必要的冲突副本，帮助你核对和恢复内容。共享目录中的文件受你在 Google Drive 中设置的共享权限影响。</p>
+  <h2>存储与共享</h2>
+  <p>文件通过 HTTPS 在设备与 Google Drive 之间直接传输。Vault Sync 开发者不接收你的笔记、账号授权或云端文件，不将 Google 用户数据出售、用于广告或训练通用 AI 模型。应用使用和传输 Google 数据遵守 <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API 服务用户数据政策</a>，包括受限使用要求。</p>
+  <p>Google 登录由浏览器或 Google Play 服务完成。应用不收集 Google 密码。桌面端使用操作系统的凭据保护或本机密码加密保存授权，Android 由 Google Play 服务管理授权。</p>
+  <h2>保留与删除</h2>
+  <p>配对信息、同步记录、文件索引和历史版本保存在设备上。本机历史按保留设置清理，也可以手动清理。移除配对会清理它独用的记录，两端的笔记和已有副本仍保留。要删除这些文件，请在对应位置管理它们。</p>
+  <p>你可以在应用设置里断开连接，或到 <a href="https://myaccount.google.com/connections">Google 账号的第三方连接</a>撤销访问权限。撤销授权不会删除已同步的文件。</p>
+  <h2>网站和联系</h2>
+  <p>本说明站由 <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">GitHub Pages</a> 托管，未加入第三方分析脚本。对本政策有疑问，请使用 Google 授权页面显示的用户支持邮箱联系开发者。</p>
+</main>
+<footer><a href="./">Vault Sync</a><a href="privacy.html">隐私政策</a><a href="terms.html">使用条款</a></footer>
+</body>
+</html>
